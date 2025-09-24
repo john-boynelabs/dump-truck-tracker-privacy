@@ -47,3 +47,6 @@ For privacy questions, contact us at: dtt_support@boynebridge.com
 
 ## Changes to This Policy
 We may update this privacy policy from time to time. Changes will be reflected with a new "Last updated" date.
+
+## Boyne Bridge Advisory Pty Ltd
+Trading as Boyne Labs
